@@ -24,13 +24,11 @@ normal text
 normal text 
 > quoted text 
 > quoted text 
-normal text 
-normal text
-
 
 ***
 
 | Glossary Term | Description |
+--- | ---
 | Depot | xxxxx |
 | Department | xxxxx |
 |Resources | xxxxx |
