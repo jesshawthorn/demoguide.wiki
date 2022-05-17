@@ -32,3 +32,8 @@ normal text
 | Department | xxxxx |
 |Resources | xxxxx |
 
+![Laglio](https://github.com/jesshawthorn/demoguide/blob/main/BLOG.png)
+
+visit our website [cetasoft.net](https://www.cetasoft.net/)
+
+If you have any questions please contact me at [jess.hawthorn@ceta.tv](mailto:jess.hawthorn@ceta.tv)
