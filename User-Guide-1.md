@@ -1,10 +1,9 @@
+# Title of my documentation
+
+## Sub-Heading
 Welcome to the demoguide wiki!
-
-# Heading 1
-
-## Heading 2
-
 ### Heading 3
+
 
 **bold**
 
