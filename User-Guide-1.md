@@ -1,3 +1,7 @@
+# Table of contents
+1. [Title of my documentation](#Title-of-my-documentation)
+2. [Sub-Heading](#Sub-Heading)
+
 # Title of my documentation
 
 ## Sub-Heading
